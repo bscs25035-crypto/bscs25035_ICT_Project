@@ -1,0 +1,22 @@
+Task-1:
+just follow the step change name and sign in to GitHub 
+
+Task-2:
+create api-txt in notepad to save keys 
+
+Task-3:
+create a groq api key and store it on the notepad in guide formate 
+
+Task-4:
+create a Pinecone api key and store it on the notepad in guide formate 
+
+Task_5:
+
+created a account on Cloudflare and get the api-key available there and token and save as like before task 
+
+Task6:
+upload the file i first some error is occurring due change setting take guidance if TA and pass code successfully
+\
+TAsk:
+replace every written api or token with the one i had store in api-key.txt and starts running the code from the top as its continue then check with different chunk 
+after some tries error start occurring try to remove them with new api keys generating but was unsuccessful then try new url link but still it not work then take guidance from a classmate then try api from new email then its start working.
