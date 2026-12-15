@@ -155,4 +155,5 @@ def home():
     return FileResponse(os.path.join(PUBLIC_DIR, "index.html"))
 
 
-app.mount("/", StaticFiles(directory=PUBLIC_DIR, html=True), name="public")
+if os.path.isdir(PUBLIC_DIR):
+    app.mount("/", StaticFiles(directory=PUBLIC_DIR, html=True), name="public")
